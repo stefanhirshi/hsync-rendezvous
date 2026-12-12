@@ -34,7 +34,7 @@ guesses the frame kind from the payload shape.
 | `relay_ok` | server → client | `RdvRelayOk` (`python/src/hsync_rendezvous/protocol.py::RdvRelayOk`) | `relay_id` |
 | `relay_error` | server → client | `RdvRelayError` (`python/src/hsync_rendezvous/protocol.py::RdvRelayError`) | `error`, `retry_after?` |
 
-`capacity` (domain `0..32`, default `0`; `CAPACITY_MAX` imported from `hsync_common/protocol/rendezvous.py::CAPACITY_MAX` and re-exported by `python/src/hsync_rendezvous/protocol.py::CAPACITY_MAX`) is the
+`capacity` (domain `0..32`, default `0`; `CAPACITY_MAX` imported from `hsync_common/protocol/rendezvous.py::CAPACITY_MAX` and re-exported by `python/src/hsync_rendezvous/protocol.py`) is the
 **advisory service-capacity hint**: the number of concurrent peer-download reads the
 peer declares it can serve (`0` = not a seeder). The handler copies it from
 `register` onto the record and relays it in every `query` peer, but it is **not
